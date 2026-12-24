@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Grok Movie Maker
+Name[ar]=Grok Movie Maker
+Name[da]=Grok Movie Maker
+Comment=Chain Grok Imagine clips into one movie
+Comment[ar]=اربط مقاطع Grok Imagine في فيلم واحد
+Comment[da]=Sæt Grok Imagine-klip sammen til en film
+Exec=grok-movie-maker
+Icon=grok-movie-maker
+Terminal=false
+Categories=AudioVideo;Video;
+StartupWMClass=grok-movie-maker
